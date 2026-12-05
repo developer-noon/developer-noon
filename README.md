@@ -1,25 +1,19 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=760&lines=Build+my+way+toward+the+solution.;Software+engineer+%E2%80%A2+Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript;Crafting+clean+code+and+expressive+web+experiences" alt="Typing intro" />
+<img src="./banner.svg" alt="Hammad Noon, Software Engineer. Build my way toward the solution." width="100%" />
 
-### Hammad Noon &nbsp;·&nbsp; Software Engineer
+<br/>
 
-<p>
-  <a href="https://github.com/developer-noon?tab=repositories"><img src="https://img.shields.io/badge/Open%20to-collaboration-7C3AED?style=for-the-badge" alt="Open to collaboration" /></a>
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
+<a href="https://github.com/developer-noon"><img src="https://img.shields.io/badge/Open%20to-collaboration-E00000?style=for-the-badge&labelColor=010463" alt="Open to collaboration" /></a>
+<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1C22B0?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=010463" alt="LinkedIn" /></a>
 
 </div>
 
----
-
-## 🎨 About
-
-I build fast, expressive web applications and turn complex workflows into simple, clean experiences. Every bug is a puzzle, and I work my way toward the solution, one reviewed change at a time.
+<br/>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#F4F5FD">
 
 ### 🧭 Focus
 - Frontend and full-stack web apps
@@ -27,7 +21,7 @@ I build fast, expressive web applications and turn complex workflows into simple
 - Workflow automation
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#F4F5FD">
 
 ### 🚀 Currently
 - Maintaining the company website at **The-Brandefy**
@@ -37,6 +31,8 @@ I build fast, expressive web applications and turn complex workflows into simple
 </td>
 </tr>
 </table>
+
+<br/>
 
 ## 🧰 Stack
 
@@ -54,12 +50,12 @@ I build fast, expressive web applications and turn complex workflows into simple
 ## 📊 GitHub at a glance
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=developer-noon&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=developer-noon&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=developer-noon&show_icons=true&theme=transparent&title_color=010463&text_color=14173F&icon_color=E00000&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=developer-noon&layout=compact&theme=transparent&title_color=010463&text_color=14173F&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=developer-noon&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=developer-noon&theme=transparent&background=F4F5FD&ring=1C22B0&fire=E00000&currStreakLabel=010463&hide_border=true" alt="Contribution streak" />
 </p>
 
 ## 🛠️ How I work
@@ -75,8 +71,8 @@ I build fast, expressive web applications and turn complex workflows into simple
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-developer--noon-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/developer-noon)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-developer--noon-010463?style=for-the-badge&logo=github&logoColor=white)](https://github.com/developer-noon)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1C22B0?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
 <br/>
 
