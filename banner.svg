@@ -1,40 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Hammad Noon, Software Engineer">
   <defs>
-    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#01023F"/>
-      <stop offset="100%" stop-color="#1C22B0"/>
+      <stop offset="60%" stop-color="#0B0F6B"/>
+      <stop offset="100%" stop-color="#14173F"/>
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#010463" stroke-opacity="0.08" stroke-width="1"/>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#AEB2E6" fill-opacity="0.18"/>
     </pattern>
   </defs>
-  <rect width="1200" height="420" fill="#F4F5FD"/>
-  <rect x="720" y="0" width="480" height="420" fill="url(#grid)"/>
-  <rect x="0" y="0" width="720" height="420" fill="url(#navy)"/>
-  <text x="64" y="86" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#AEB2E6" letter-spacing="3">SOFTWARE ENGINEER</text>
-  <text font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-weight="800" fill="#FFFFFF">
-    <tspan x="64" y="196" font-size="88">Hammad</tspan>
-    <tspan x="64" y="278" font-size="88">Noon.</tspan>
-  </text>
-  <rect x="64" y="308" width="96" height="8" fill="#E00000"/>
-  <text x="64" y="356" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="500" fill="#E6E7FA">Build my way toward the solution.</text>
-  <rect x="800" y="64" width="320" height="292" fill="#FFFFFF" stroke="#010463" stroke-width="2"/>
-  <rect x="800" y="64" width="320" height="8" fill="#E00000"/>
-  <g font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif">
-    <text x="832" y="120" font-size="13" font-weight="700" fill="#E00000" letter-spacing="2.5">CURRENTLY</text>
-    <text x="832" y="164" font-size="24" font-weight="800" fill="#14173F">Company website</text>
-    <text x="832" y="192" font-size="17" font-weight="600" fill="#565A86">The-Brandefy</text>
-    <rect x="832" y="222" width="256" height="2" fill="#010463" fill-opacity="0.15"/>
-    <text x="832" y="260" font-size="16" font-weight="600" fill="#14173F">Pull requests · Reviews · Merges</text>
-    <text x="832" y="290" font-size="16" font-weight="600" fill="#14173F">Clean, tested code</text>
-    <text x="832" y="320" font-size="16" font-weight="600" fill="#14173F">Shipped to production</text>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#dots)"/>
+  <circle cx="1080" cy="120" r="170" fill="none" stroke="#1C22B0" stroke-width="2" stroke-opacity="0.8"/>
+  <circle cx="1080" cy="120" r="110" fill="none" stroke="#AEB2E6" stroke-width="1" stroke-opacity="0.35"/>
+  <circle cx="1080" cy="120" r="44" fill="#E00000"/>
+  <rect x="930" y="250" width="120" height="120" fill="none" stroke="#E6E7FA" stroke-opacity="0.45" stroke-width="2" transform="rotate(18 990 310)"/>
+  <rect x="960" y="280" width="60" height="60" fill="#1C22B0" transform="rotate(18 990 310)"/>
+  <polygon points="700,40 760,140 640,140" fill="#E00000" fill-opacity="0.85"/>
+  <polygon points="820,330 880,420 760,420" fill="#AEB2E6" fill-opacity="0.35"/>
+  <path d="M 600 420 Q 720 260 860 420" fill="none" stroke="#AEB2E6" stroke-opacity="0.4" stroke-width="2"/>
+  <line x1="0" y1="392" x2="1200" y2="392" stroke="#1C22B0" stroke-width="2" stroke-opacity="0.9"/>
+  <rect x="0" y="0" width="14" height="420" fill="#E00000"/>
+  <text x="64" y="112" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#AEB2E6" letter-spacing="4">HAMMAD NOON</text>
+  <text x="64" y="208" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="78" font-weight="800" fill="#FFFFFF">Software Engineer</text>
+  <text x="64" y="252" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="500" fill="#E6E7FA">Build my way toward the solution.</text>
+  <g font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">
+    <rect x="64" y="290" width="112" height="36" fill="#F4F5FD"/>
+    <text x="120" y="313" text-anchor="middle" fill="#14173F">NEXT.JS</text>
+    <rect x="188" y="290" width="104" height="36" fill="#1C22B0"/>
+    <text x="240" y="313" text-anchor="middle" fill="#FFFFFF">REACT</text>
+    <rect x="304" y="290" width="128" height="36" fill="#E00000"/>
+    <text x="368" y="313" text-anchor="middle" fill="#FFFFFF">TYPESCRIPT</text>
   </g>
-  <g font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">
-    <rect x="800" y="380" width="104" height="26" fill="#010463"/>
-    <text x="852" y="398" text-anchor="middle" fill="#FFFFFF">NEXT.JS</text>
-    <rect x="912" y="380" width="88" height="26" fill="#1C22B0"/>
-    <text x="956" y="398" text-anchor="middle" fill="#FFFFFF">REACT</text>
-    <rect x="1008" y="380" width="112" height="26" fill="#E00000"/>
-    <text x="1064" y="398" text-anchor="middle" fill="#FFFFFF">TYPESCRIPT</text>
+  <g font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#E6E7FA">
+    <text x="64" y="366">The-Brandefy · Multan, Pakistan</text>
   </g>
 </svg>
