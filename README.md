@@ -2,10 +2,8 @@
 
 <img src="./banner.svg" alt="Hammad Noon, Software Engineer. Build my way toward the solution." width="100%" />
 
-<br/>
-
-<a href="https://github.com/developer-noon"><img src="https://img.shields.io/badge/Open%20to-collaboration-E00000?style=for-the-badge&labelColor=010463" alt="Open to collaboration" /></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1C22B0?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=010463" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-E00000?style=flat-square&labelColor=010463" alt="Open to collaboration" />
+<img src="https://img.shields.io/badge/BASED%20IN-MULTAN%2C%20PAKISTAN-010463?style=flat-square&labelColor=F4F5FD" alt="Based in Multan, Pakistan" />
 
 </div>
 
@@ -13,69 +11,86 @@
 
 <table>
 <tr>
-<td width="50%" valign="top" bgcolor="#F4F5FD">
-
-### 🧭 Focus
-- Frontend and full-stack web apps
-- Clean, maintainable TypeScript
-- Workflow automation
-
+<td width="33%" valign="top" bgcolor="#010463">
+<h3><font color="#AEB2E6">01 · FOCUS</font></h3>
+<font color="#FFFFFF">
+Frontend and full-stack web apps<br/>
+Clean, maintainable TypeScript<br/>
+Workflow automation
+</font>
 </td>
-<td width="50%" valign="top" bgcolor="#F4F5FD">
-
-### 🚀 Currently
-- Maintaining the company website at **The-Brandefy**
-- Shipping through feature branches and pull requests
-- Sharpening system design and deployment
-
+<td width="33%" valign="top" bgcolor="#F4F5FD">
+<h3><font color="#E00000">02 · CURRENTLY</font></h3>
+<font color="#14173F">
+Maintaining the company website at <b>The-Brandefy</b><br/>
+Shipping through feature branches and pull requests<br/>
+Sharpening system design and deployment
+</font>
+</td>
+<td width="33%" valign="top" bgcolor="#E6E7FA">
+<h3><font color="#010463">03 · PRINCIPLES</font></h3>
+<font color="#14173F">
+Understand the problem first<br/>
+Small, reviewable changes<br/>
+Test, merge, and ship
+</font>
 </td>
 </tr>
 </table>
 
-<br/>
-
-## 🧰 Stack
+## STACK
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,tailwind,git,github,vercel" alt="Tech stack" />
 </p>
 
-| Area | Tools |
-|---|---|
-| **Frontend** | Next.js, React, TypeScript, Tailwind CSS |
-| **Backend** | Node.js, API routes |
-| **Workflow** | Git, GitHub pull requests, feature branches |
-| **Hosting** | Hostinger |
+<table>
+<tr>
+<td bgcolor="#F4F5FD" width="25%"><b>Frontend</b><br/>Next.js · React · TypeScript · Tailwind CSS</td>
+<td bgcolor="#F4F5FD" width="25%"><b>Backend</b><br/>Node.js · API routes</td>
+<td bgcolor="#F4F5FD" width="25%"><b>Workflow</b><br/>Git · GitHub pull requests · feature branches</td>
+<td bgcolor="#F4F5FD" width="25%"><b>Hosting</b><br/>Hostinger</td>
+</tr>
+</table>
 
-## 📊 GitHub at a glance
+## GITHUB
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=developer-noon&show_icons=true&theme=transparent&title_color=010463&text_color=14173F&icon_color=E00000&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=developer-noon&layout=compact&theme=transparent&title_color=010463&text_color=14173F&hide_border=true" alt="Top languages" />
-</p>
+<table>
+<tr>
+<td align="center" width="50%">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=developer-noon&show_icons=true&theme=transparent&title_color=010463&text_color=14173F&icon_color=E00000&hide_border=true" alt="GitHub stats" />
+</td>
+<td align="center" width="50%">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=developer-noon&layout=compact&theme=transparent&title_color=010463&text_color=14173F&hide_border=true" alt="Top languages" />
+</td>
+</tr>
+</table>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=developer-noon&theme=transparent&background=F4F5FD&ring=1C22B0&fire=E00000&currStreakLabel=010463&hide_border=true" alt="Contribution streak" />
 </p>
 
-## 🛠️ How I work
+## HOW I WORK
 
-> Code is poetry, and every shipped feature is a line worth reading.
+<table>
+<tr>
+<td bgcolor="#010463" width="25%"><font color="#FFFFFF"><b>01</b><br/>Understand the problem before writing the solution</font></td>
+<td bgcolor="#1C22B0" width="25%"><font color="#FFFFFF"><b>02</b><br/>Branch small, reviewable changes off <code>main</code></font></td>
+<td bgcolor="#E00000" width="25%"><font color="#FFFFFF"><b>03</b><br/>Review, test, and merge through pull requests</font></td>
+<td bgcolor="#14173F" width="25%"><font color="#FFFFFF"><b>04</b><br/>Ship, then watch the result in production</font></td>
+</tr>
+</table>
 
-1. **Understand** the problem before writing the solution
-2. **Branch** small, reviewable changes off `main`
-3. **Review, test, and merge** through pull requests
-4. **Ship** and watch the result in production
+<p align="center"><i>"Code is poetry, and every shipped feature is a line worth reading."</i></p>
 
-## 📫 Let's connect
+## CONNECT
+
+<p align="center">
+  <a href="https://github.com/developer-noon"><img src="https://img.shields.io/badge/GITHUB-DEVELOPER--NOON-010463?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-1C22B0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-developer--noon-010463?style=for-the-badge&logo=github&logoColor=white)](https://github.com/developer-noon)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1C22B0?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-
 <br/>
-
-✨ *Thanks for stopping by.* ✨
-
+<sub>THANKS FOR STOPPING BY</sub>
 </div>
