@@ -1,8 +1,6 @@
 <h1 align="center">Hey <img src="https://skillicons.dev/icons?i=wave" height="30px" width="30px" alt="wave" /> I'm Hammad Noon</h1>
 
-<div align="center">
 <img src="./banner.svg" alt="Hammad Noon, Software Engineer. Build my way toward the solution." width="100%" />
-</div>
 
 ## 📌 About Me
 - 💡 <em>Software engineer building fast, expressive web apps with Next.js, React, and TypeScript.</em>
@@ -18,32 +16,40 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=developer-noon&background=14173F&ring=E00000&fire=E00000&currStreakLabel=AEB2E6&sideLabels=E6E7FA&dates=AEB2E6&border=1C22B0" alt="Hammad Noon's GitHub Streak" />
 </p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=developer-noon&theme=darkhub&no-frame=true&row=1&column=6" alt="Hammad Noon's GitHub Trophies" />
+</p>
 
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=ts,js" alt="TypeScript and JavaScript" />
 </p>
 
 > ## Frontend
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" alt="React, Next.js, Tailwind CSS, HTML5, CSS3" />
 </p>
 
 > ## Backend
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" />
 </p>
 
 > ## Database
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql" alt="Database" />
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
 </p>
 
-> ## Tools & Workflow
+> ## DevOps & Cloud
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Tools" />
+  <b>Hosting:</b> Hostinger
+</p>
+
+> ## Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github" alt="Git and GitHub" />
 </p>
 
 ## 🔗 Connect with Me
