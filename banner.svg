@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Hammad Noon, Software Engineer">
+  <defs>
+    <radialGradient id="glow" cx="10%" cy="0%" r="105%">
+      <stop offset="0%" stop-color="#01023F"/>
+      <stop offset="100%" stop-color="#1C22B0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.10"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="380" rx="24" fill="url(#glow)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#dots)"/>
+  <rect x="72" y="72" width="210" height="34" rx="17" fill="#ffffff" fill-opacity="0.12"/>
+  <text x="177" y="95" text-anchor="middle" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6E7FA" letter-spacing="1.5">SOFTWARE ENGINEER</text>
+  <text x="72" y="190" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="66" font-weight="800" fill="#ffffff">Hammad Noon</text>
+  <text x="72" y="236" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#E6E7FA">Build my way toward the solution.</text>
+  <g font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    <rect x="72" y="266" width="112" height="36" rx="18" fill="#F4F5FD"/>
+    <text x="128" y="290" text-anchor="middle" fill="#14173F">Next.js</text>
+    <rect x="196" y="266" width="100" height="36" rx="18" fill="#F4F5FD"/>
+    <text x="246" y="290" text-anchor="middle" fill="#14173F">React</text>
+    <rect x="308" y="266" width="130" height="36" rx="18" fill="#F4F5FD"/>
+    <text x="373" y="290" text-anchor="middle" fill="#14173F">TypeScript</text>
+  </g>
+  <rect x="800" y="72" width="328" height="236" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.2"/>
+  <g font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif">
+    <text x="832" y="120" font-size="14" font-weight="700" fill="#AEB2E6" letter-spacing="1.2">CURRENTLY</text>
+    <text x="832" y="158" font-size="20" font-weight="700" fill="#ffffff">Company website</text>
+    <text x="832" y="184" font-size="16" font-weight="500" fill="#E6E7FA">The-Brandefy</text>
+    <line x1="832" y1="212" x2="1096" y2="212" stroke="#ffffff" stroke-opacity="0.2"/>
+    <text x="832" y="246" font-size="16" font-weight="600" fill="#ffffff">Pull requests · Reviews · Merges</text>
+    <text x="832" y="276" font-size="16" font-weight="600" fill="#ffffff">Clean, tested code</text>
+  </g>
+  <rect x="72" y="336" width="120" height="6" rx="3" fill="#E00000"/>
+</svg>
